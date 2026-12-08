@@ -5,11 +5,11 @@ cask "oci-cloudshell-desktop" do
   url "https://github.com/Soooda/homebrew-tap/releases/download/v#{version}/oci-cloudshell-desktop-#{version}-arm64.dmg"
   name "OCI Cloudshell Desktop"
   desc "Unofficial desktop wrapper for OCI Cloud Shell"
-  homepage "https://github.com/Soooda/oci-cloudshell-desktop"
+  homepage "https://github.com/Soooda/homebrew-tap"
 
   depends_on arch: :arm64
   depends_on cask: "font-hack-nerd-font"
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "OCI Cloudshell Desktop.app"
 
