@@ -1,6 +1,6 @@
 cask "oci-cloudshell-desktop" do
-  version "0.1.0"
-  sha256 "1131fe106efcbf5140153de73c60752ac198e419347047e1b03a6695d267bd1f"
+  version "0.2.0"
+  sha256 "24166ef581f8f88188dea1fd80a3ade8cdf06bac4a4eea9dd63febc7991b6909"
 
   url "https://github.com/Soooda/homebrew-tap/releases/download/v#{version}/oci-cloudshell-desktop-#{version}-arm64.dmg"
   name "OCI Cloudshell Desktop"
