@@ -1,11 +1,11 @@
 cask "oci-cloudshell-desktop" do
-  version "0.2.0"
-  sha256 "24166ef581f8f88188dea1fd80a3ade8cdf06bac4a4eea9dd63febc7991b6909"
+  version "0.2.1"
+  sha256 "748cc0aa54144bb7367e4c9315acef868f1fe1d70afac429532a62482f6050b5"
 
-  url "https://github.com/Soooda/homebrew-tap/releases/download/v#{version}/oci-cloudshell-desktop-#{version}-arm64.dmg"
+  url "https://github.com/Soooda/oci-cloudshell-desktop/releases/download/v#{version}/oci-cloudshell-desktop-#{version}-arm64.dmg"
   name "OCI Cloudshell Desktop"
   desc "Unofficial desktop wrapper for OCI Cloud Shell"
-  homepage "https://github.com/Soooda/homebrew-tap"
+  homepage "https://github.com/Soooda/oci-cloudshell-desktop"
 
   depends_on arch: :arm64
   depends_on cask: "font-hack-nerd-font"
